@@ -3,7 +3,7 @@ Database and Frameworks
 
 **# Types of Frameworks**
 | No. | Type of Framework | What It Does |
-| 1 | Frontend Framework | Builds the visual part of an application that users interact with. |
+| 1 | Frontend Framework | Builds the visual part of an application that users interact with.
 | 2 | Backend Framework | Handles server operations and application logic. |
 | 3 | Full-Stack Framework | Supports both frontend and backend development. |
 | 4 | Mobile Development Framework | Helps developers build mobile applications. |
